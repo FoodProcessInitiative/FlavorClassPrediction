@@ -36,6 +36,7 @@ The trained model was used to predict output values for 12 flavor classes. The p
 - ```coffee_dataset.csv```: csv file with IUPACName CanonicalSMILES, and intensity data. Upload this file under directory '/content/drive/My Drive/'
 - ```model240610bk2.zip```: After unzipping, upload the files under model directory '/content/drive/My Drive/model240610bk2'
 - ```pred_radar.ipynb```: jupyternotebook for flavor class prediction
+- ```pyrazine_flavor01_3-1.csv```: Binary flavor-descriptor matrix (54 pyrazines × 65 flavor terms)
 
 ## Reference of coffee_dataset.csv
 Refer to 'Table III. Normalized Peak Volumes' in the next.
