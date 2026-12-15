@@ -37,9 +37,19 @@ The trained model was used to predict output values for 12 flavor classes. The p
 - ```model240610bk2.zip```: After unzipping, upload the files under model directory '/content/drive/My Drive/model240610bk2'
 - ```pred_radar.ipynb```: jupyternotebook for flavor class prediction
 - ```pyrazine_flavor01_3-1.csv```: Binary flavor-descriptor matrix (54 pyrazines × 65 flavor terms)
-
+- ```peanut_dataset.csv```: csv file with IUPACName CanonicalSMILES, and intensity data. Upload this file under directory '/content/drive/My Drive/'
+- ```cocoa_dataset.csv```: csv file with IUPACName CanonicalSMILES, and intensity data. Upload this file under directory '/content/drive/My Drive/'
+    
 ## Reference of coffee_dataset.csv
 Refer to 'Table III. Normalized Peak Volumes' in the next.
 - Cordero C, Liberto E, Bicchi C, Rubiolo P, Reichenbach SE, Tian X, et al. Targeted and non-targeted approaches for complex natural sample profiling by GC× GC-qMS. Journal of chromatographic science. 2010;48(4):251-61.
+
+## Reference of peanut_dataset.csv
+Refer to 'TABLE 2 Determination of volatile compounds in roasted peanuts by GC–MS.' in the next.
+- Zhang L, Shi P, Sun J, Xie M, Wang H, Shi T, et al. Analysis of roasted peanuts based on GC–MS combined with GC–IMS. Food Science & Nutrition. 2024;12(3):1888-901.
+
+## Reference of cocoa_dataset.csv
+Refer to 'Table S1: concentrations (mg/Kg) of volatile compounds in unroasted (F1-F59) and roasted cocoa beans (T1-T59)' in 1-s2.0-S0963996920301265-mmc1.xlsx of Supplementary Data 1.
+- Marseglia A, Musci M, Rinaldi M, Palla G, Caligiani A. Volatile fingerprint of unroasted and roasted cocoa beans (Theobroma cacao L.) from different geographical origins. Food Research International. 2020;132:109101.
 
 
